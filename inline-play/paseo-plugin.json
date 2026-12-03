@@ -1,0 +1,6 @@
+{
+  "id": "inline-play",
+  "name": "Inline play",
+  "description": "An agent shows a short WAV or MP3 from its workspace as a Play button in the chat.",
+  "requirements": { "paseo": ">=0.18.0" }
+}

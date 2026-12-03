@@ -23,6 +23,8 @@ updates:
       - /model-pricing
       - /firstmate
       - /herald
+      - /grilling
+      - /inline-play
     schedule:
       interval: monthly
     groups:

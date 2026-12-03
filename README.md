@@ -10,6 +10,8 @@ Plugins for [Paseo](https://paseo.sh). One folder per plugin, each self-containe
 | [`herald/`](herald) | `herald` | A sidebar panel of every agent waiting on you — a question, a permission, a finished turn — each with a one-sentence summary a helper agent wrote, and the Paseo app speaks that sentence when it happens. |
 | [`model-pricing/`](model-pricing) | `model-pricing` | One sidebar table of what every model costs, across Anthropic, OpenAI, Fireworks AI, Ollama Cloud and OpenRouter, with the context window and capabilities beside each price. |
 | [`firstmate/`](firstmate) | `firstmate` | Talk to one first mate agent and it runs a crew of worker agents, each in its own git worktree, with a sidebar board of the crew beside the conversation. A Paseo-native take on [firstmate](https://github.com/kunchenguid/firstmate). |
+| [`grilling/`](grilling) | `grilling` | An agent asks one question as a card in the chat, with its recommendation; your choice, confidence and reasoning go back as one message. Not on npm: install it from a commit. |
+| [`inline-play/`](inline-play) | `inline-play` | An agent shows a short WAV or MP3 from its workspace as a Play button in the chat. Not on npm: install it from a commit. |
 
 ## Install
 

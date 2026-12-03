@@ -1,0 +1,6 @@
+{
+  "id": "grilling",
+  "name": "Grilling",
+  "description": "An agent asks one question as a card in the chat and gets one structured answer back",
+  "requirements": { "paseo": ">=0.18.2" }
+}
